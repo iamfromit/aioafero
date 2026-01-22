@@ -42,7 +42,12 @@ test = [
 ]
 cli = [
   "click",
+  "prompt-toolkit>=3.0",
+  "python-dotenv",
 ]
+
+[project.scripts]
+aioafero-cli = "aioafero.cli.app:main"
 
 [project.urls]
 Repository = "https://github.com/Expl0dingBanana/aioafero"
